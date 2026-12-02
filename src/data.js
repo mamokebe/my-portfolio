@@ -126,7 +126,8 @@ export const skillGroups = [
       'Postman',
       'Docker',
       'kubernetes',
-      'Jenkins'
+      'Jenkins',
+      'CI/CD Pipelines'
     ],
   },
   {
@@ -151,7 +152,7 @@ export const projects = [
     description:
       'A healthcare website with AI-powered features, including a chatbot for user inquiries and admin functionality, built with React, Node.js, Express.js and MySQL Database.',
       
-    tags: ['React', 'Node.js','Express', 'Claude API' ,'MySQL', 'Admin Panel'], 
+    tags: ['React','Context API', 'Node.js','Express', 'Claude API' ,'MySQL', 'Admin Panel'], 
     live: 'https://senahomecare.vercel.app/',
     code: 'https://github.com/mamokebe/senahomecarenew',
     gradient: 'from-sunset-400 to-sunset-700',
@@ -172,7 +173,7 @@ export const projects = [
     title: 'Forge code and Studio Software solutions Website',
     description:
       'A modern, responsive website for a software development company, featuring a clean design, easy navigation, and a showcase of their services and projects.',
-    tags: ['React', 'Node.js', 'express', 'MongoDB', 'JWT', 'Stripe', 'Admin Dashboard'],
+    tags: ['React', 'Zustand', 'Node.js', 'express', 'MongoDB', 'JWT', 'Stripe', 'Admin Dashboard'],
     live: 'https://fcsorg.com',
     code: 'https://github.com/mamokebe/forgecodefrontend',
     gradient: 'from-sunset-400 to-sunset-700',
@@ -183,7 +184,7 @@ export const projects = [
     title: 'Male Barber Salon Website',
     description:
       'A modern, responsive website for a male barber salon, featuring a clean design, easy navigation, service listings and appointment booking.',
-    tags: ['React', 'Tailwind CSS', 'Responsive Design'],
+    tags: ['React','Context API','Node.js','Express','MongoDB', 'Tailwind CSS', 'Responsive Design'],
     live: 'https://barbersalon-eight.vercel.app/',
     code: 'https://github.com/mamokebe/barberfrontend',
     gradient: 'from-sunset-400 to-sunset-700',
@@ -194,7 +195,7 @@ export const projects = [
     title: 'AI-powered Study Planner App',
     description:
       'A web application that helps students plan and manage their study schedules, with AI-powered features for personalized recommendations and task prioritization.',
-    tags: ['React', 'Node.js', 'Express', 'Tailwind'],
+    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind'],
     live: 'https://summerstudyfrontend.vercel.app/',
     code: 'https://github.com/mamokebe/summerstudyfrontend',
     gradient: 'from-sunset-500 to-sunset-900',
@@ -204,7 +205,7 @@ export const projects = [
     title: 'Odaa Beauty salon website',
     description:
       'A responsive beauty product salon website with a clean design, built with React and Tailwind CSS.',
-    tags: ['React', 'Node.js', 'MySQL', 'JWT'],
+    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT'],
     live: 'https://odaa-beauty.vercel.app/',
     code: 'https://github.com/mamokebe/odaa-beauty',
     gradient: 'from-sunset-400 to-sunset-800',
